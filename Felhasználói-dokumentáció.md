@@ -8,6 +8,8 @@ A projekt egy egyszerű, súlyméréssel és motorral ellátott koktélgépet mu
 * 16x2 LCD + I2C
 * Forgókódoló (Rotary Encoder)
 * Súlymérő cella + HX711 konverter
+* SM-ULN2003 meghajtó
+* L298N-MOD meghajtó
 * Breadboard
 * 12V tápegység
 * 5V tápegység
