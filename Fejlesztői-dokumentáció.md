@@ -64,6 +64,10 @@ _Képernyők váltása:_
       }
     }`
 
+# Kész projekt
+
+![Final statement](https://raw.githubusercontent.com/somlaiadam/otherstuff/main/photo_2022-01-26_00-37-44.jpg)
+
 # Felmerült problémák:
 
 A projekt során a legnagyobb felmerülő probléma a perlasztikus pumpák szállítás közbeni elkeveredése, amelyet így 3D nyomtatott modellekkel és különböző motorokkal próbáltunk helyettesíteni.
